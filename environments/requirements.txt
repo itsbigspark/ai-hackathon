@@ -122,7 +122,7 @@ Send2Trash==1.8.0
 setuptools==66.0.0
 six==1.16.0
 sniffio==1.2.0
-soupsieve==2.4
+soupsieve==4.0
 stack-data==0.2.0
 tensorboard==2.10.0
 tensorboard-data-server==0.6.1
